@@ -1,184 +1,94 @@
 ---
 layout: default
-title: "Ravi Garibaldi Akbar"
-description: "Project Management Officer and visual designer from Jakarta, Indonesia. 8+ years in fintech and on-demand services."
+description: "Special projects manager at Gojek in Jakarta. Ten years in payments and food delivery, making merchant onboarding, support and compliance work better."
 ---
-
-<!-- ══ HERO ══ -->
-<section class="hero">
-  <div class="container">
-    <div class="hero-grid">
-      <div class="hero-content">
-        <p class="hero-eyebrow fade-up">Jakarta, Indonesia</p>
-        <h1 class="hero-name fade-up delay-1">
-          Ravi<br><em>Garibaldi</em><br>Akbar
-        </h1>
-        <p class="hero-bio fade-up delay-2">
-          Project Management Officer with 8+ years in fintech and on-demand services,
-          building operational systems that bring digital inclusion to Indonesian MSMEs.
-          Also a visual designer with a love for editorial craft and meaningful aesthetics.
-        </p>
-        <div class="hero-actions fade-up delay-3">
-          <a href="{{ '/about/' | relative_url }}" class="btn btn--primary">About Me</a>
-          <a href="{{ site.resume_url }}" target="_blank" rel="noopener" class="btn btn--outline">View Resume ↗</a>
-          <a href="{{ '/design/' | relative_url }}" class="btn btn--outline">Design Works</a>
-        </div>
-      </div>
-      <div class="hero-photo fade-up delay-2">
-        <img src="{{ '/assets/profile.jpg' | relative_url }}"
-             alt="Ravi Garibaldi Akbar"
-             width="196" height="196">
-      </div>
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="pitch">
+      <h1>I make long processes short.</h1>
+      <p>I’m Ravi, a special projects manager at Gojek in Jakarta. Getting a small merchant onboarded used to take 29 days. We redesigned the flow and brought it down to 3.</p>
+      <p class="actions">
+        <a class="button" href="{{ site.resume_url }}">Read my resume</a>
+        <a href="{{ site.author.linkedin }}">LinkedIn</a>
+      </p>
     </div>
+
+    <figure class="calendar">
+      <div class="days" id="days" role="img" aria-label="A tear-off calendar with 29 days. Only the first 3 are left; the other 26 have been torn off."></div>
+      <figcaption>
+        <span>Days to onboard a small merchant</span>
+        <span class="switch" id="switch" hidden>
+          <button type="button" data-days="29" aria-pressed="false">Before: 29</button>
+          <button type="button" data-days="3" aria-pressed="true">After: 3</button>
+        </span>
+      </figcaption>
+    </figure>
   </div>
-</section>
+</div>
 
-<!-- ══ RECENT BLOG ══ -->
-<section class="section">
-  <div class="container">
-    <div class="section-header fade-up">
-      <p class="eyebrow">Writing</p>
-      <h2 class="section-title">Recent Posts</h2>
-      <p class="section-sub">Thoughts on product, design, and the occasional life update.</p>
-    </div>
+  <section id="work" class="wrap">
+    <h2>Selected work</h2>
 
-    <div class="blog-grid">
-      {% assign posts = site.posts | limit: 3 %}
-      {% if posts.size > 0 %}
-        {% for post in posts %}
-        <a class="blog-card fade-up delay-{{ forloop.index }}" href="{{ post.url | relative_url }}">
-          <div class="card-meta">
-            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-            {% if post.category %}<span class="tag">{{ post.category }}</span>{% endif %}
-          </div>
-          <h3 class="card-title">{{ post.title }}</h3>
-          <p class="card-excerpt">{{ post.excerpt | strip_html | truncatewords: 28 }}</p>
-        </a>
-        {% endfor %}
-      {% else %}
-        <p style="color: var(--text-3); font-style: italic;">
-          No posts yet — first one coming soon.
-        </p>
-      {% endif %}
-    </div>
-
-    {% if site.posts.size > 3 %}
-    <a href="{{ '/blog/' | relative_url }}" class="see-more">All posts</a>
-    {% endif %}
-  </div>
-</section>
-
-<!-- ══ SKILLS ══ -->
-<section class="section">
-  <div class="container">
-    <div class="section-header fade-up">
-      <p class="eyebrow">Expertise</p>
-      <h2 class="section-title">What I Do</h2>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-item fade-up delay-1">
-        <p class="skill-label">Business</p>
-        <div class="skill-tags">
-          <span class="skill-tag">Project Management</span>
-          <span class="skill-tag">Stakeholder Engagement</span>
-          <span class="skill-tag">Process Improvement</span>
-          <span class="skill-tag">Operational Strategy</span>
-        </div>
+    <article>
+      <h3>Merchant onboarding, from 29 days to 3</h3>
+      <div>
+        <p>I led the redesign of the end-to-end onboarding flow for small merchants joining Gojek. Within two weeks of the new app release, three times as many merchants were starting the process, and the share who finished had doubled.</p>
+        <p class="meta">Gojek, Sales Excellence</p>
       </div>
-      <div class="skill-item fade-up delay-2">
-        <p class="skill-label">Technical</p>
-        <div class="skill-tags">
-          <span class="skill-tag">SQL</span>
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">Looker Studio</span>
-          <span class="skill-tag">Tableau</span>
-          <span class="skill-tag">JIRA</span>
-          <span class="skill-tag">Salesforce</span>
-        </div>
-      </div>
-      <div class="skill-item fade-up delay-3">
-        <p class="skill-label">Design</p>
-        <div class="skill-tags">
-          <span class="skill-tag">Adobe InDesign</span>
-          <span class="skill-tag">Illustrator</span>
-          <span class="skill-tag">Photoshop</span>
-          <span class="skill-tag">Editorial Design</span>
-          <span class="skill-tag">UI/UX</span>
-        </div>
-      </div>
-      <div class="skill-item fade-up delay-4">
-        <p class="skill-label">Languages</p>
-        <div class="skill-tags">
-          <span class="skill-tag">Indonesian (Native)</span>
-          <span class="skill-tag">English (Fluent)</span>
-          <span class="skill-tag">TOEFL iBT: 102</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </article>
 
-<!-- ══ DESIGN PREVIEW ══ -->
-<section class="section">
-  <div class="container">
-    <div class="section-header fade-up">
-      <p class="eyebrow">Creative Work</p>
-      <h2 class="section-title">Design Works</h2>
-      <p class="section-sub">Editorial layouts, illustration, and visual identity — where craft meets communication.</p>
-    </div>
+    <article>
+      <h3>Support tickets down 97%</h3>
+      <div>
+        <p>Managed merchants had to raise a ticket to change their content. I launched features that let them update it themselves.</p>
+        <dl class="bars">
+          <div><dt>Oct 2022</dt><dd><i style="width:100%"></i><b>552 tickets</b></dd></div>
+          <div><dt>Sep 2023</dt><dd><i style="width:2.72%"></i><b>15 tickets</b></dd></div>
+        </dl>
+        <p>I later led the rollout of self-serve data changes. Tickets fell to a third and adoption doubled within four weeks of launch.</p>
+        <p class="meta">Gojek, Sales Excellence</p>
+      </div>
+    </article>
 
-    <div class="design-grid">
-      {% assign works = site.data.design_works | limit: 3 %}
-      {% for work in works %}
-      <a class="design-card fade-up delay-{{ forloop.index }}"
-         {% if work.link != "" %}href="{{ work.link }}" target="_blank" rel="noopener"{% else %}href="{{ '/design/' | relative_url }}"{% endif %}>
-        <div class="design-thumb">
-          {% if work.image != "" %}
-            <img src="{{ work.image | relative_url }}" alt="{{ work.title }}">
-          {% else %}
-            <div class="design-placeholder">
-              🎨
-              <span>{{ work.type }}</span>
-            </div>
-          {% endif %}
-        </div>
-        <div class="design-body">
-          <p class="design-type">{{ work.type }} · {{ work.year }}</p>
-          <h3 class="design-title">{{ work.title }}</h3>
-          <p class="design-desc">{{ work.description | truncatewords: 18 }}</p>
-        </div>
+    <article>
+      <h3>A new sales tool, with no break in daily work</h3>
+      <div>
+        <p>I took our internal sales tool from business requirements to launch while we phased out the third-party tool the Sales team relied on. Daily sales operations carried on throughout.</p>
+        <p class="meta">Gojek, Sales Excellence</p>
+      </div>
+    </article>
+
+    <article>
+      <h3>Identity checks and central bank audits</h3>
+      <div>
+        <p>I built GoPay’s KYC unit, which handled 5,000 submissions a day within its service target and made verified accounts possible. I also wrote the merchant onboarding procedure that helped GoPay pass two central bank audits in a row.</p>
+        <p class="meta">GoPay, Operations</p>
+      </div>
+    </article>
+    <p class="more"><a href="{{ '/about/' | relative_url }}">See my full career history</a></p>
+  </section>
+
+<section class="tint">
+  <div class="wrap">
+    <h2>I also design</h2>
+    <p class="lead">I freelanced as a visual designer from 2014 to 2020, on editorial work, web designs and product mockups.</p>
+    <div class="shelf">
+      {% for work in site.data.design_works limit: 3 %}
+      <a href="{{ '/design/' | relative_url }}">
+        <img src="{{ work.image | relative_url }}" alt="" loading="lazy">
+        <b>{{ work.title }}</b>
       </a>
       {% endfor %}
     </div>
-
-    <a href="{{ '/design/' | relative_url }}" class="see-more">All design works</a>
+    <p class="more"><a href="{{ '/design/' | relative_url }}">See all design works</a></p>
   </div>
 </section>
 
-<!-- ══ GET IN TOUCH ══ -->
-<section class="section">
-  <div class="container">
-    <div style="
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--r-lg);
-      padding: 2.5rem 2rem;
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 1.5rem;
-    " class="fade-up">
-      <div>
-        <p class="eyebrow" style="margin-bottom:.5rem;">Open to Collaboration</p>
-        <h2 style="font-family: var(--serif); font-size: 1.65rem; font-weight: 700; letter-spacing: -.02em; color: var(--text); margin-bottom: .5rem;">
-          Let's create something together.
-        </h2>
-        <p style="font-size: .95rem; color: var(--text-2); max-width: 440px;">
-          I'm currently open to collaboration in visual design, editorial projects,
-          and product/operations consulting.
-        </p>
-      </div>
-      <a href="mailto:{{ site.author.email }}" class="btn btn--primary">
-        Get in Touch →
-      </a>
-    </div>
-  </div>
+<section class="wrap block">
+  <h2>From the blog</h2>
+  {% for post in site.posts limit: 3 %}
+  {% include post-row.html post=post %}
+  {% endfor %}
 </section>
+
+<script src="{{ '/assets/calendar.js' | relative_url }}"></script>

@@ -109,6 +109,8 @@ rvgba.github.io/
 ├── _layouts/
 │   ├── default.html     ← Main site layout (nav + footer)
 │   └── post.html        ← Blog post layout
+├── _includes/
+│   └── post-row.html    ← One blog post in a list
 ├── _posts/
 │   ├── NEW_POST_TEMPLATE.md   ← Copy this to write new posts
 │   └── YYYY-MM-DD-*.md        ← Your blog posts
@@ -116,7 +118,9 @@ rvgba.github.io/
 │   └── design_works.yml ← Manage your design portfolio here
 ├── assets/
 │   ├── css/style.css    ← All styles
-│   ├── profile.jpg      ← Your profile photo
+│   ├── calendar.js      ← Tear-off calendar on the home page
+│   ├── portrait.jpg     ← Profile photo on the About page
+│   ├── share.png        ← Picture shown when the link is shared
 │   └── images/design/   ← Design work images go here
 ├── index.html           ← Home page
 ├── blog/index.html      ← Blog listing
@@ -152,10 +156,13 @@ Edit `_config.yml`:
 - `resume_url` — link to your resume PDF
 
 ### Update profile photo
-Replace `assets/profile.jpg` with your photo. Keep the filename the same, or update the reference in `index.html`.
+Replace `assets/portrait.jpg` with your photo (portrait shape, 4:5). Keep the filename the same.
 
-### Change skills on Home page
-Edit the skills section in `index.html`.
+### Change the work stories on the Home page
+Edit the "Selected work" section in `index.html`.
+
+### Change skills
+Edit the skills list in `about/index.html`.
 
 ### Update About Me content
 Edit `about/index.html` — the experience entries are plain HTML, easy to update.

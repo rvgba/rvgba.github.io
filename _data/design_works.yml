@@ -2,6 +2,24 @@
 # Sourced from 2015 Portfolio (RVGBA)
 # Images are in /assets/images/design/
 
+# The first three also show on the home page.
+
+- title: "DBS Foundation — 'Profit untuk Misi Sosial'"
+  type: "Publication Design"
+  year: "2018"
+  description: "Cover and layout design for 'Profit untuk Misi Sosial' — a publication by DBS Foundation & UKM Center FEB UI exploring social enterprise and MSME development in Indonesia."
+  image: "/assets/images/design/dbs_profit_misi_sosial.jpg"
+  link: "https://www.dbs.id/id/sme-id/buku-profit-untuk-misi-sosial"
+  tags: ["Editorial", "Print", "Publication"]
+
+- title: "UI Guide 2012 — Art Director"
+  type: "Magazine Design"
+  year: "2012"
+  description: "Art Director for UI Guide 2012 — the annual magazine by Badan Otonom Economica FEB UI for incoming freshmen. Responsible for the complete layout, visual identity, and final production of the magazine."
+  image: "/assets/images/design/uiguide.jpg"
+  link: ""
+  tags: ["Magazine", "Art Direction", "Editorial", "InDesign"]
+
 - title: "Stark — Character Illustration"
   type: "Digital Illustration"
   year: "2014"
@@ -65,19 +83,3 @@
   image: "/assets/images/design/kanopi_poster.jpg"
   link: ""
   tags: ["Poster", "Print", "Branding", "Layout"]
-
-- title: "UI Guide 2012 — Art Director"
-  type: "Magazine Design"
-  year: "2012"
-  description: "Art Director for UI Guide 2012 — the annual magazine by Badan Otonom Economica FEB UI for incoming freshmen. Responsible for the complete layout, visual identity, and final production of the magazine."
-  image: "/assets/images/design/uiguide.jpg"
-  link: ""
-  tags: ["Magazine", "Art Direction", "Editorial", "InDesign"]
-
-- title: "DBS Foundation — 'Profit untuk Misi Sosial'"
-  type: "Publication Design"
-  year: "2018"
-  description: "Cover and layout design for 'Profit untuk Misi Sosial' — a publication by DBS Foundation & UKM Center FEB UI exploring social enterprise and MSME development in Indonesia."
-  image: "/assets/images/design/dbs_profit_misi_sosial.jpg"
-  link: "https://www.dbs.id/id/sme-id/buku-profit-untuk-misi-sosial"
-  tags: ["Editorial", "Print", "Publication"]
