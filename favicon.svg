@@ -1,23 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <defs>
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;display=swap');
-    </style>
-  </defs>
-  <!-- Background circle -->
-  <rect width="32" height="32" rx="7" fill="#1A1714"/>
-  <!-- Rv text -->
-  <text
-    x="16"
-    y="23"
-    font-family="Georgia, 'Times New Roman', serif"
-    font-size="17"
-    font-weight="700"
-    font-style="italic"
-    fill="#FAF8F5"
-    text-anchor="middle"
-    letter-spacing="-0.5"
-  >Rv</text>
-  <!-- Accent dot -->
-  <circle cx="24.5" cy="9.5" r="2.5" fill="#B5451B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- One page of the tear-off calendar on the home page -->
+  <path fill="#ffd426" d="M0 0h64v64H0z"/>
+  <path fill="#1f35c7" d="M0 0h64v16H0z"/>
+  <path fill="#1f35c7" d="M42 45.29Q42.56 46.04 42.79 46.46L50.38 57H37.64Q35.58 53.16 31.13 46.13H24.25V57H13.2Q13.57 47.91 13.57 40Q13.57 32.09 13.2 23H24.25V23.05H33.85Q43.31 23.05 47.06 26.09Q50.8 29.13 50.8 34.33Q50.8 38.41 48.81 41.22Q46.82 44.03 42 45.29ZM24.25 32.04V37.38H30.57Q34.55 37.38 36.59 37.12Q38.63 36.86 39.42 36.3Q40.22 35.74 40.22 34.66Q40.22 33.63 39.47 33.07Q38.72 32.51 36.66 32.27Q34.6 32.04 30.57 32.04Z"/>
 </svg>
