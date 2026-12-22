@@ -61,15 +61,8 @@ figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-conten
 #work { padding-block: clamp(64px, 9vw, 112px); }
 #work article { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 14px clamp(32px, 6vw, 80px); margin-top: clamp(44px, 6vw, 68px); }
 #work article p { max-width: 62ch; }
-#work article p + p, .bars + p { margin-top: 12px; }
+#work article p + p { margin-top: 12px; }
 .meta { color: #565b82; font-size: .95rem; }
-.bars { margin-block: 20px; }
-.bars > div { display: grid; grid-template-columns: 5.2em minmax(0, 1fr); align-items: center; }
-.bars > div + div { margin-top: 8px; }
-.bars dd { display: flex; align-items: center; gap: 12px; padding-right: 7em; }
-.bars i { flex: none; height: 30px; background: var(--blue); }
-.bars > div + div i { background: var(--pink); }
-.bars b { flex: none; }
 
 /* Shared by the inner pages */
 .block { padding-block: clamp(56px, 8vw, 96px); }
