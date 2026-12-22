@@ -92,6 +92,7 @@ figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-conten
 .gallery p + p { margin-top: 8px; }
 
 /* Blog */
+.personal { margin-top: clamp(56px, 8vw, 96px); }
 .post h1 { font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.12; }
 .post-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 6px clamp(32px, 6vw, 80px); margin-top: 40px; }
 .block > .post-row:first-child { margin-top: 0; }

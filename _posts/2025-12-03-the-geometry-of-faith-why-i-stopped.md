@@ -3,13 +3,14 @@ layout: post
 title: "The Geometry of Faith: Why I Stopped Drawing Straight Lines"
 date: 2025-12-03 16:14:00 +0700
 category: "Philosophy"
+section: personal
 tags: [Divergent, Growth, Introspection, Philosophy, Spirituality]
 excerpt: "Life is rarely a straight line. It is a chaotic web. And if my philosophy is too rigid to bend, it will break."
 show_excerpt: false   # the excerpt quotes the post, so only show it in lists
 home: false           # listed on the Blog page only
 ---
 
-For a long time, I viewed religion through the lens of pop culture. specifically, the faction system in *Divergent*. I thought, perhaps religion is simply humanity’s attempt to discover the meaning of life and leave a legacy, just using different "methodologies." We choose our faction, but we are all trying to save the same city.
+For a long time, I viewed religion through the lens of pop culture, specifically, the faction system in *Divergent*. I thought, perhaps religion is simply humanity’s attempt to discover the meaning of life and leave a legacy, just using different "methodologies." We choose our faction, but we are all trying to save the same city.
 
 In this mindset, I built a mental equation for how to live a good life. It was linear, clean, and rigid:
 

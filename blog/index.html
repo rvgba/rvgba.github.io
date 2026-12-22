@@ -12,7 +12,21 @@ permalink: /blog/
 </div>
 
 <div class="wrap block">
-  {% for post in site.posts %}
-  {% include post-row.html post=post %}
-  {% endfor %}
+  {% assign work_posts = site.posts | where_exp: "post", "post.section != 'personal'" %}
+  {% assign personal_posts = site.posts | where_exp: "post", "post.section == 'personal'" %}
+  <section>
+    <h2>Work and economics</h2>
+    {% for post in work_posts %}
+    {% include post-row.html post=post %}
+    {% endfor %}
+  </section>
+  {% if personal_posts.size > 0 %}
+  <section class="personal" id="personal">
+    <h2>Personal</h2>
+    <p class="lead">My own opinions and reflections, separate from my work.</p>
+    {% for post in personal_posts %}
+    {% include post-row.html post=post %}
+    {% endfor %}
+  </section>
+  {% endif %}
 </div>

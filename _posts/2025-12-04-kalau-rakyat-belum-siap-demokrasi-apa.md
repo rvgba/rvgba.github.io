@@ -3,6 +3,7 @@ layout: post
 title: 'Kalau Rakyat "Belum Siap" Demokrasi, Apa Jawabannya Otoriter?'
 date: 2025-12-04 10:43:00 +0700
 category: "Opinion"
+section: personal
 lang: id
 excerpt: "Is it better to have an authoritative government if the people are uneducated? This question has been bugging my mind for quite some time."
 show_excerpt: false   # the excerpt repeats the opening, so only show it in lists
@@ -15,7 +16,7 @@ This has been in my draft since 4 April 2025, but I finally have the time and en
 
 Lagi kepikiran banget sama diskusi bareng temen soal pertanyaan klasik ini: *Is it better to have an authoritative government if the people are uneducated?* *This question has been bugging my mind for quite some time*.
 
-*I disagree right away, of course, but unable to explain or elaborate on why I disagree with what they proposed.* Setelah dipikir-pikir lagi, gw akhirnya bisa menjelaskan kenapa gw punya pandangan lain,
+*I disagree right away, of course, but unable to explain or elaborate on why I disagree with what they proposed.* Setelah dipikir-pikir lagi, gw akhirnya bisa menjelaskan kenapa gw punya pandangan lain.
 
 **The Danger of Playing God** Poin utama gw sebenernya simpel: Kita harus hati-hati buat gak bersikap seolah kita Tuhan yang bisa *decide* apa yang terbaik buat orang lain.
 

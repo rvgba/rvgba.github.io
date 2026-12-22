@@ -7,6 +7,7 @@ layout: default
       <h1>{{ page.title }}</h1>
       {% unless page.show_excerpt == false %}<p>{{ page.excerpt | strip_html | truncatewords: 40 }}</p>{% endunless %}
       <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.reading_time %}, {{ page.reading_time }} minute read{% endif %}</p>
+      {% if page.section == "personal" %}<p class="meta"><b>Personal post.</b> These are my own views, separate from my work.</p>{% endif %}
     </div>
   </div>
   <div class="wrap block prose">
