@@ -51,7 +51,7 @@ excerpt: "One or two sentences summarizing the post."
 ---
 ```
 
-Optional settings: `section: personal` lists a post under Personal on the Blog page and labels it as your own views (posts without it go under Work and economics), `home: false` keeps a post off the home page, `show_excerpt: false` shows the excerpt in lists only, and `lang: id` marks a post written in Indonesian.
+Optional settings: `section: personal` lists a post under Personal on the Blog page and labels it as your own views, and asks search engines not to list it (posts without it go under Work and economics), `home: false` keeps a post off the home page, `show_excerpt: false` shows the excerpt in lists only, and `lang: id` marks a post written in Indonesian.
 
 Available categories: `PMO`, `Design`, `Personal`, `Tech`, `Indonesia` — or make your own.
 

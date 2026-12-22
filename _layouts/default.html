@@ -6,6 +6,7 @@
   {% assign share_title = page.title | default: "Ravi Garibaldi Akbar, special projects manager" %}
   <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.excerpt | default: page.description | default: site.description | strip_html | strip_newlines | escape }}">
+  {% if page.section == "personal" %}<meta name="robots" content="noindex">{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ share_title | escape }}">
   <meta property="og:description" content="{{ page.excerpt | default: page.description | default: site.description | strip_html | strip_newlines | escape }}">
