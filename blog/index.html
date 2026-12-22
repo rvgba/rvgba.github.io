@@ -15,7 +15,7 @@ permalink: /blog/
   {% assign work_posts = site.posts | where_exp: "post", "post.section != 'personal'" %}
   {% assign personal_posts = site.posts | where_exp: "post", "post.section == 'personal'" %}
   <section>
-    <h2>Work and economics</h2>
+    <h2>Career and ideas</h2>
     {% for post in work_posts %}
     {% include post-row.html post=post %}
     {% endfor %}

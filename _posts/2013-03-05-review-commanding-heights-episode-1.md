@@ -3,6 +3,7 @@ layout: post
 title: "Review Commanding Heights Episode 1: The Battle of Ideas"
 date: 2013-03-05 21:50:00 +0700
 category: "Economics"
+note: "Written as a university assignment in 2013."
 lang: id
 excerpt: "I know this is silly, but Commanding Heights is worth watching. The first episode is about the battle of ideas about planned economy by John Maynard Keynes and market-based economy by Friedrich von Hayek."
 show_excerpt: false   # the excerpt repeats the opening, so only show it in lists
