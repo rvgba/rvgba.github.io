@@ -41,13 +41,13 @@ h1 { font: 400 clamp(2.7rem, 6vw, 4.9rem)/1.04 var(--display); color: var(--blue
 .button:hover { background: var(--ink); color: #fff; }
 
 /* Calendar */
-.days { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(6px, 1vw, 12px); }
-.day { position: relative; aspect-ratio: 1 / 1.08; border-top: clamp(7px, 1vw, 11px) solid var(--blue); }
+.days { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(6px, 1vw, 12px); }
+.day { position: relative; aspect-ratio: 1 / .95; border-top: clamp(7px, 1vw, 11px) solid var(--blue); }
 /* What stays on the pad once a leaf is gone */
 .day::before { content: ""; position: absolute; inset: 0 0 auto; height: 9px; background: var(--cloth);
   clip-path: polygon(0 0, 100% 0, 100% 60%, 88% 95%, 74% 45%, 60% 100%, 45% 55%, 30% 90%, 14% 40%, 0 85%); }
 .leaf { position: absolute; inset: 0; display: grid; place-items: center; background: var(--cloth); color: var(--pink);
-  font: 400 clamp(1.15rem, 2.7vw, 2.1rem)/1 var(--display); transform-origin: 10% 0;
+  font: 400 clamp(1.05rem, 2.2vw, 1.75rem)/1 var(--display); transform-origin: 10% 0;
   transition: transform .45s cubic-bezier(.5, 0, .9, .5) var(--wait, 0ms), opacity .2s linear calc(var(--wait, 0ms) + .25s); }
 .torn .leaf { transform: translateY(75%) rotate(16deg); opacity: 0; }
 figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 20px; font-weight: 500; }
@@ -135,7 +135,6 @@ footer :focus-visible { outline-color: var(--yellow); }
   nav .name { width: 100%; }
 }
 @media (max-width: 560px) {
-  .days { grid-template-columns: repeat(7, minmax(0, 1fr)); }
   .gallery { columns: 1; }
 }
 @media (prefers-reduced-motion: reduce) {

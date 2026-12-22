@@ -1,30 +1,35 @@
-// Tear-off calendar in the hero: 29 leaves, of which 3 stay on.
+// Tear-off work calendar in the hero. It is an illustration: the number of
+// pages is decorative and does not stand for real figures.
 {
-  const days = document.getElementById('days');
+  const calendar = document.getElementById('days');
   const controls = document.getElementById('switch');
   const buttons = [...controls.querySelectorAll('button')];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const week = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
+  const rows = 4;
+  const kept = 4;
 
-  days.innerHTML = Array.from({ length: 29 }, (_, i) =>
-    `<span class="day"><span class="leaf">${i + 1}</span></span>`).join('');
-  const cells = [...days.children];
+  calendar.innerHTML = Array.from({ length: rows * week.length }, (_, i) =>
+    `<span class="day"><span class="leaf">${week[i % week.length]}</span></span>`).join('');
+  const cells = [...calendar.children];
 
-  function show(count) {
+  function show(view) {
+    const after = view === 'after';
     cells.forEach((cell, i) => {
-      // Tear from the last day back; put leaves back from the first day on.
-      const order = count === 3 ? 28 - i : i - 3;
-      cell.style.setProperty('--wait', still ? '0ms' : `${Math.max(0, order) * 40}ms`);
-      cell.classList.toggle('torn', i >= count);
+      // Tear from the last page back; put pages back from the first one on.
+      const order = after ? cells.length - 1 - i : i - kept;
+      cell.style.setProperty('--wait', still ? '0ms' : `${Math.max(0, order) * 55}ms`);
+      cell.classList.toggle('torn', after && i >= kept);
     });
-    buttons.forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.days) === count)));
-    days.setAttribute('aria-label', count === 3
-      ? 'A tear-off calendar with 29 days. Only the first 3 are left; the other 26 have been torn off.'
-      : 'A tear-off calendar with all 29 days still on it.');
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+    calendar.setAttribute('aria-label', after
+      ? 'Illustration of a tear-off work calendar. Most of its pages have been torn off.'
+      : 'Illustration of a tear-off work calendar with all its pages still on.');
   }
 
-  buttons.forEach(b => b.addEventListener('click', () => show(Number(b.dataset.days))));
+  buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.view)));
   controls.hidden = false;
 
-  if (still) show(3);
-  else setTimeout(() => show(3), 900);
+  if (still) show('after');
+  else setTimeout(() => show('after'), 900);
 }
