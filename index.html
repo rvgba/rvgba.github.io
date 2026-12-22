@@ -87,9 +87,11 @@ description: "Special projects manager at Gojek in Jakarta. Ten years in payment
 
 <section class="wrap block">
   <h2>From the blog</h2>
-  {% for post in site.posts limit: 3 %}
+  {% assign home_posts = site.posts | where_exp: "post", "post.home != false" %}
+  {% for post in home_posts limit: 3 %}
   {% include post-row.html post=post %}
   {% endfor %}
+  <p class="more"><a href="{{ '/blog/' | relative_url }}">See all posts</a></p>
 </section>
 
 <script src="{{ '/assets/calendar.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

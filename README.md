@@ -51,6 +51,8 @@ excerpt: "One or two sentences summarizing the post."
 ---
 ```
 
+Optional settings: `home: false` keeps a post off the home page, `show_excerpt: false` shows the excerpt in lists only, and `lang: id` marks a post written in Indonesian.
+
 Available categories: `PMO`, `Design`, `Personal`, `Tech`, `Indonesia` — or make your own.
 
 ### Step 3 — Write in Markdown
