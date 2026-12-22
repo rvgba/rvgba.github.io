@@ -122,7 +122,7 @@ rvgba.github.io/
 │   ├── css/style.css    ← All styles
 │   ├── calendar.js      ← Tear-off calendar on the home page
 │   ├── portrait.jpg     ← Profile photo on the About page
-│   ├── share.png        ← Picture shown when the link is shared
+│   ├── share-card.png   ← Picture shown when the link is shared
 │   └── images/design/   ← Design work images go here
 ├── index.html           ← Home page
 ├── blog/index.html      ← Blog listing
